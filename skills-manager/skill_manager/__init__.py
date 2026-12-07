@@ -1,2 +1,0 @@
-"""Shared Athena Skills manager."""
-

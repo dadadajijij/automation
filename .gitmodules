@@ -4,3 +4,6 @@
 [submodule "agent/skills/orobas-agora-support"]
 	path = agent/skills/common/orobas-agora-support
 	url = git@github.com:JamieLiu67/orobas-agora-support.git
+[submodule "skills-manager"]
+	path = skills-manager
+	url = git@github.com:dadadajijij/skills-manager.git
